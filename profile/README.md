@@ -1,11 +1,13 @@
 # FakeGamerPerl
 
-Modern, FFI-based Perl bindings for game and graphics C libraries.
+Modern, FFI-based Perl bindings for game and graphics libraries.
 
 This organization is the home for my 'FakeGamerPerl' projects: small, independently buildable CPAN distributions that
 make useful C libraries available to Perl without writing XS. The goal is to keep the native library, the binding
 layer, and the user-facing API cleanly separated—and to make the result easy to install, test, and demo on Windows,
 Linux, and macOS.
+
+You'll also find games I've written here.
 
 ## Why?
 
