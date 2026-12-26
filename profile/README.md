@@ -11,9 +11,11 @@ You'll also find games I've written here.
 
 ## Why?
 
+Free will.
+
 Perl is a surprisingly good glue language for games and tools: asset pipelines, editors, mod loaders, visual novels,
 prototype engines, and test harnesses all benefit from fast access to native libraries. Most existing Perl game
-bindings are old XS wrappers tied to obsolete library versions.
+bindings are old XS wrappers tied to obsolete library versions. I wanted to change that.
 
 ## Projects
 
