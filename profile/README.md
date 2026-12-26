@@ -22,7 +22,7 @@ bindings are old XS wrappers tied to obsolete library versions. I wanted to chan
 | Repository | CPAN | Alien provider | What it provides |
 | --- | --- | --- | --- |
 | [`SDL3.pm`](https://github.com/Perl-SDL3/SDL3.pm) | [`SDL3`](https://metacpan.org/dist/SDL3) | [`Alien::SDL3`](https://github.com/Perl-SDL3/Alien-SDL3.pm) [[CPAN](https://metacpan.org/dist/Alien-SDL3)] | SDL3 plus image, mixer, and TTF bindings |
-| [`Raylib`](https://github.com/FakeGamerPerl/Raylib.pm) | [`Raylib`](https://metacpan.org/dist/Raylib) | | A simple and easy-to-use library to enjoy videogames programming |
+| [`Raylib`](https://github.com/FakeGamerPerl/Raylib.pm) | [`Raylib`](https://metacpan.org/dist/Raylib) | | A simple and easy-to-use library to for game dev |
 | [`Game::PhysicsFS`](https://github.com/FakeGamerPerl/Alien-PhysFS) | [`Game::PhysicsFS`](https://metacpan.org/dist/Alien-PhysFS) | | A virtual filesystem for ZIP/7z/GRP/WAD-style asset loading |
 
 ## Contributing
