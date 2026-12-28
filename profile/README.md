@@ -14,7 +14,7 @@ Perl is a surprisingly good glue language for games and tools: asset pipelines, 
 | ------------------------------------------------------------------ | ----------------------------------------------------------- | ----------------------------------------------------------- |
 | [`Raylib.pm`](https://github.com/FakeGamerPerl/Raylib.pm)          | [`Raylib`](https://metacpan.org/dist/Raylib)                | A simple and easy-to-use library to for game dev            |
 | [`SDL3.pm`](https://github.com/FakeGamerPerl/SDL3.pm)              | [`SDL3`](https://metacpan.org/dist/SDL3)                    | SDL3 core plus image, mixer, and TTF bindings               |
-| [`Game::PhysicsFS`](https://github.com/FakeGamerPerl/Alien-PhysFS) | [`Game::PhysicsFS`](https://metacpan.org/dist/Alien-PhysFS) | A virtual filesystem for ZIP/7z/GRP/WAD-style asset loading |
+| [`Alien::PhysicsFS`](https://github.com/FakeGamerPerl/Alien-PhysFS) | [`Alien::PhysicsFS`](https://metacpan.org/dist/Alien-PhysFS) | A virtual filesystem for ZIP/7z/GRP/WAD-style asset loading |
 
 ---
 
